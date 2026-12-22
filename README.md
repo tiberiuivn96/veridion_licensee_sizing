@@ -33,7 +33,7 @@ A client wants revenue and employee counts for a list of software licensees to p
   - **Siemens AG vs. Siemens Energy AG:** Siemens Gamesa was delisted in 2023 and belongs to Siemens Energy AG, a separate corporate group from Siemens AG.
   - **Latest filings vs. model year:** Used FY2025 filings from `mfinante.gov.ro` for client pricing on Yazaki and Cargill, while keeping FY2024 to benchmark our 2024 model fairly. Basically did some research and looked for the most recent data where available
   - **Ace Hardware nuance:** Its $10.043B FY2025 figure is corporate wholesale revenue sold to ~5,250 independent member stores, not total retail checkout sales.
-  - **Contract & spelling traps:** Qnity spun off from DuPont in Nov 2025; `Tischlerei Thünemann` was missing its `ü` umlaut; `Steyn Holding` was struck off in Luxembourg in July 2020.]
+  - **Contract & spelling traps:** Qnity spun off from DuPont in Nov 2025; `Tischlerei Thünemann` was missing its `ü` umlaut; `Steyn Holding` was struck off in Luxembourg in July 2020.
 
 ---
 
@@ -55,7 +55,7 @@ The model beats a simple industry average and hits its 80% coverage target, **bu
 1. **Clean & check identity first:** Standardize spelling/diacritics and kick missing-country or brand-only rows (`Uber Eats`, `Phoenix Group`) straight back to the client.
 2. **Verify life & sort by type:** Cross-check trade register status against recent tax filings to catch dormant firms; route banks/public agencies to non-revenue metrics and large/listed firms straight to official filings (SEC, full national balance sheets).
 3. **Model only confirmed private SMEs:** Add digital signals (website, job listings, LinkedIn headcount) to narrow the 46.7× revenue gap, and adjust for country wage/price differences.
-4. **Focus human review where deal value is highest:** At 100 rows, review all exceptions manually (~1–2 days); at 10,000 rows, automate Steps 1–3 and reserve human audits for the top 5–10% of accounts and M&A/spin-off alerts.]
+4. **Focus human review where deal value is highest:** At 100 rows, review all exceptions manually (~1–2 days); at 10,000 rows, automate Steps 1–3 and reserve human audits for the top 5–10% of accounts and M&A/spin-off alerts.
 
 ---
 
@@ -64,7 +64,7 @@ The model beats a simple industry average and hits its 80% coverage target, **bu
 - **Clean up 1 in 3 accounts first:** 5 of the 15 rows are dead, dormant, or unidentifiable (`Wirecard`, `Steyn Holding`, `Alin Panificație`, `Uber Eats`, `Phoenix Group`).
 - **Confirm contract scope:** Ask whether pricing covers local subsidiaries or global parents (`Siemens Shanghai`, `Siemens Gamesa`), and confirm `Qnity`'s contract transferred after the DuPont spin-off.
 - **Why blanks are good news:** Leaving revenue blank on banks, public agencies, confidential startups, and ambiguous names prevents awkward mispricing during renewal talks.
-- **Use SME estimates for broad pricing tiers** (e.g., Micro / Small / Mid), not as exact revenue quotes.]
+- **Use SME estimates for broad pricing tiers** (e.g., Micro / Small / Mid), not as exact revenue quotes.
 
 ---
 
